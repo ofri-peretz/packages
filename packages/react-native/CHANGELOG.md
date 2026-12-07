@@ -1,5 +1,11 @@
 # @elevenlabs/react-native
 
+## 1.3.4
+
+### Patch Changes
+
+- 2fa9a95: Stop the native audio session when a voice session fails to start after the session was started, so a failed start leaves no active audio session behind.
+
 ## 1.3.3
 
 ### Patch Changes
